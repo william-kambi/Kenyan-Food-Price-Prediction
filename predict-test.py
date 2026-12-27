@@ -3,8 +3,8 @@ import sys
 
 import requests
 
-# Put your cloud address here once the service is deployed
-CLOUD_HOST = ""
+
+CLOUD_HOST = "food-price-env.eba-mmyurjih.eu-north-1.elasticbeanstalk.com"
 
 # Environment check
 if (len(sys.argv) > 1 and sys.argv[1] == "local") or not CLOUD_HOST:
