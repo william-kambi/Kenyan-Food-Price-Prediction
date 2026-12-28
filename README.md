@@ -55,7 +55,7 @@ The model is served with Flask through a `/predict` endpoint.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Bruce2Cluny191/Kenyan-Food-Price-Prediction.git
+   git clone https://github.com/william-kambi/Kenyan-Food-Price-Prediction.git
    cd Kenyan-Food-Price-Prediction
    ```
 2. Install the dependencies:
@@ -128,7 +128,7 @@ The service was deployed on AWS Elastic Beanstalk (Docker on Amazon Linux 2023, 
    ```
    The file must be named `Dockerfile`, with a capital D, and be committed to Git. To deploy later changes, commit them and run `eb deploy`.
 
-   ![Deployment](./Images/AWS-EB-creating-environment(e).png)
+   ![Deployment](./Images/AWS-EB-Creating-environment.png)
 
 2. Check the environment and copy its CNAME into `CLOUD_HOST` in `predict-test.py`:
    ```bash
