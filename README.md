@@ -157,7 +157,7 @@ The service was deployed on AWS Elastic Beanstalk (Docker on Amazon Linux 2023, 
 
 ### Options for Reproducers
 
-The AWS environment has been terminated . Create your own with the steps above, or contact me on [LinkedIn](https://www.linkedin.com/in/chasseur2valeurs/) to relaunch it.
+The AWS environment has been terminated . Create your own with the steps above, or contact me on [LinkedIn](https://www.linkedin.com/in/william-kambi/) to relaunch it.
 
 ## Reproducibility
 
