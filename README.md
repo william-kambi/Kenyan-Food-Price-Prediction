@@ -1,8 +1,6 @@
 # Kenyan-Food-Price-Prediction
-# Kenyan Food Price Prediction
-
 ---
-
+![kenyan food price prediction](./Images/Kenyan%20Food%20Price%20Prediction%20.png)
 ## Table of Contents
 1. [Problem Description](#problem-description)
 2. [Data Processing](#data-processing)
